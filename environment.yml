@@ -1,0 +1,12 @@
+name: astra-de
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - openpyxl
+  - python-duckdb
+  - matplotlib
+  - jupyter
+  - ipykernel
+  - pip

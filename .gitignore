@@ -1,0 +1,8 @@
+data/output/
+*.duckdb
+.ipynb_checkpoints/
+__pycache__/
+
+# Data study case milik perusahaan - tidak di-upload ke repo publik
+data/raw/*.xlsx
+data/raw/*.csv
